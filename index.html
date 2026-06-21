@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphic To-Do | FontAwesome Icons</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="glass-container">
+            <header>
+                <h1 class="page-title">✨ To Do List ✨</h1>
+            </header>
+
+            <div class="task-input-section">
+                <div class="input-group">
+                    <input type="text" id="newTaskInput" placeholder="Write your next task..." autocomplete="off">
+                    <button id="addTaskBtn" class="add-btn">+ Add Task</button>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="task-counter">
+                    <span id="totalTasks">0</span> total 
+                    <span id="completedTasks">0</span> done 
+                    <span id="remainingTasks">0</span> remaining 
+                </div>
+                <button id="clearCompletedBtn" class="clear-completed-btn">
+                    <i class="fas fa-trash-alt"></i> Clear completed
+                </button>
+            </div>
+
+            <div id="taskListContainer" class="task-list"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
